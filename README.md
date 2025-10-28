@@ -2,7 +2,7 @@
 # Sound and Light Sensor Circuit using ATtiny85
 
 This project is a compact **sound and light sensing circuit** built around the **ATtiny85** microcontroller.  
-It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone** to detect changes in ambient light and sound levels. The processed signals control an LED indicator through a transistor stage.
+It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone** to detect changes in ambient light and sound levels like in the wind. The processed signals control an LED indicator through a transistor stage.
 
 ---
 
