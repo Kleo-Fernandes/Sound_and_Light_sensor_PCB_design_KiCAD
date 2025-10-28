@@ -6,7 +6,7 @@ It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone**
 
 ---
 
-## ⚙️ Features
+## Features
 - **ATtiny85 microcontroller** for compact, low-power operation  
 - **LDR sensor(A9060)** for detecting light intensity  
 - **Condenser microphone** for capturing sound variations  
@@ -16,7 +16,7 @@ It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone**
 
 ---
 
-## 🧠 Working Principle
+## Working Principle
 1. The **microphone** captures sound vibrations and converts them into voltage variations.  
 2. The **LDR** changes resistance with light intensity, generating a corresponding voltage signal.  
 3. Both signals are processed by the **ATtiny85**, which makes logical decisions based on thresholds coded in firmware.  
@@ -25,7 +25,7 @@ It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone**
 
 ---
 
-## 🧩 Components Used
+## Components Used
 - ATtiny85 microcontroller  
 - Condenser microphone  
 - A9060 LDR 
@@ -34,13 +34,6 @@ It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone**
 - 3.3V Battery cell  
 - KiCad for schematic and PCB design  
 
----
-
-## 💡 Applications
-- Ambient light and sound level monitoring  
-- Automatic light/sound triggered indicator  
-- Smart home or IoT sensor node prototype  
-- Educational project for learning embedded system design  
 
 ---
 
