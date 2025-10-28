@@ -8,9 +8,8 @@ It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone**
 
 ## ⚙️ Features
 - **ATtiny85 microcontroller** for compact, low-power operation  
-- **LDR sensor** for detecting light intensity  
+- **LDR sensor(A9060)** for detecting light intensity  
 - **Condenser microphone** for capturing sound variations  
-- **Transistor driver (A9060)** to switch the LED based on sensor inputs  
 - **Battery powered (3.3V)** for portable applications  
 - **Minimal component count** for cost-effective design  
 - **Fully designed PCB in KiCad**
