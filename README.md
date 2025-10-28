@@ -1,4 +1,4 @@
-# Sound_and_Light_sensor_PCB_design_KiCAD
+
 # Sound and Light Sensor Circuit using ATtiny85
 
 This project is a compact **sound and light sensing circuit** built around the **ATtiny85** microcontroller.  
@@ -28,9 +28,8 @@ It combines an **LDR (Light Dependent Resistor)** and a **condenser microphone**
 
 ## 🧩 Components Used
 - ATtiny85 microcontroller  
-- LDR (Light Dependent Resistor)  
 - Condenser microphone  
-- A9060 NPN transistor  
+- A9060 LDR 
 - Resistors (10kΩ, 5.6kΩ, etc.)  
 - LED  
 - 3.3V Battery cell  
@@ -58,9 +57,15 @@ You are free to use, modify, and distribute it with attribution.
 
 ---
 
-### 👤 Author
-**Kleo Fernandes**  
+
 Designed and developed the schematic and PCB layout in KiCad.
+
+<img width="1413" height="527" alt="image" src="https://github.com/user-attachments/assets/3eee0b96-7c4c-443c-8f59-c85f854952bb" />
+
+<img width="1152" height="800" alt="image" src="https://github.com/user-attachments/assets/2a3d32ea-af15-4e52-ad04-aea26bce2f03" />
+
+
+<img width="1258" height="876" alt="image" src="https://github.com/user-attachments/assets/9fc46a1a-6740-40d2-8a1b-234ab061f638" />
 
 
 <img width="648" height="327" alt="image" src="https://github.com/user-attachments/assets/da867073-4407-454c-a7d8-53471593f53e" />
